@@ -1,0 +1,136 @@
+/* BookingStep1.css */
+
+.booking-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Service Card */
+
+.service-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.service-image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.service-body {
+  padding: 25px;
+}
+
+/* Calendar */
+
+.react-calendar {
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  padding: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.react-calendar__tile {
+  height: 55px;
+  border-radius: 12px;
+  margin: 3px;
+}
+
+.react-calendar__tile:hover {
+  background: #198754;
+  color: white;
+}
+
+/* Available Dates */
+
+.available-day {
+  background: #198754 !important;
+  color: white !important;
+  font-weight: 700;
+  border-radius: 12px;
+}
+
+/* Closed Dates */
+
+.closed-day {
+  background: #eeeeee !important;
+  color: #999 !important;
+  border-radius: 12px;
+}
+
+/* Slot Buttons */
+
+.slot-btn {
+  height: 45px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.active-slot {
+  transform: scale(1.05);
+}
+
+/* Selected Box */
+
+.selected-box {
+  background: #f8f9fa;
+
+  border-left: 5px solid #198754;
+
+  padding: 20px;
+
+  border-radius: 15px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .service-card {
+    position: relative !important;
+  }
+
+  .booking-card {
+    padding: 20px;
+  }
+
+  .react-calendar__tile {
+    height: 45px;
+  }
+}
+
+/* Selected Date */
+
+.react-calendar__tile--active {
+  background: #0d6efd !important;
+  color: white !important;
+  border-radius: 12px;
+}
+
+.react-calendar__tile--active:enabled:hover,
+.react-calendar__tile--active:enabled:focus {
+  background: #0d6efd !important;
+  color: white !important;
+}
+
+/* Available Date */
+
+.available-day {
+  background: #198754 !important;
+  color: white !important;
+  font-weight: 700;
+  border-radius: 12px;
+}
+
+/* Selected Available Date Override */
+
+.available-day.react-calendar__tile--active {
+  background: #0d6efd !important;
+  color: white !important;
+}
